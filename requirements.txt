@@ -1,0 +1,5 @@
+pymupdf
+python-docx
+ollama
+customtkinter
+tkinterdnd2
